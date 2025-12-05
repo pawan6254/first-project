@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset='utf-8'>
+    <title>Login page</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: aliceblue;
+            background-image: url("img/banner.jpg");
+            background-size: cover;
+        }
+
+        .Login-container {
+            text-align: center;
+            width: 300px;
+          
+        }
+
+        .Login-container h2 {
+            margin-bottom: 20px;
+            font-size: 28px;
+            color: #008080;
+        }
+
+        .Login-container label {
+            margin: 10px 0 5px;
+            
+        }
+
+        .Login-container form {
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .Login-container input {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+        }
+
+        .Login-container button {
+            padding: 10px;
+            background-color: lightseagreen;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            justify-items: center;
+        }
+
+        .center-text {
+            text-align: center;
+            width: 100%;
+            margin-top: 10px;
+        }
+        b{
+            color: #008080;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="Login-container">
+        <h2>Admin Login</h2>
+        <form>
+            <div>
+                <label><span class="icons"></span><b>Email</b></label>
+                <input type="Email" placeholder="enter your email" required><br>
+                <label><span class="icons"></span><b>Password</b></label>
+                <input type="password" placeholder="enter password" required><br>
+                <button type="submit"><a href="admin.html">Sign in</a></button>
+            </div>
+    </div>
+</body>
+
+</html>

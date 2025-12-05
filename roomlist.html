@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <a href="index.html"><img class="logo" src="img/mylogo.jpg.jpeg" alt="image1"></a>
+    <nav>
+        <ul>
+          <a href="customerbooking.html">Customer Bookings</a> |
+          <a href="manageroom.html">Manage Rooms</a> |
+          <a href="roomlist.html">Room List</a> |
+          <a href="admin.html">Admin</a>
+        </ul>
+    </nav>
+</div>
+<h1>Admin Dashboard</h1>
+  <section>
+    <h3>Room List</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Room Type</th>
+          <th>Price</th>
+          <th>Stock</th>
+          <th>Image</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="roomTable"></tbody>
+    </table>
+  </section>
+  <script src="script.js"></script>
+</body>
+
+</html>

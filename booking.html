@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <a href="index.html"><img class="logo" src="img/mylogo.jpg.jpeg" alt="image1"></a>
+    <nav>
+        <ul>
+          <a href="index.html">Home</a> |
+          <a href="rooms.html">View Rooms</a> |
+          <a href="booking.html">Book Now</a> |
+          <a href="Loginpage.html">Admin</a>
+        </ul>
+    </nav>
+</div>
+  <form id="bookingForm">
+    <h1>Booking Form:</h1>
+    <label for="">Check-in</label>
+    <input type="date" name="checkin" required>
+    <label for="">Check-out</label>
+    <input type="date" name="checkout" required><br>
+    <label for="">Room Type</label>
+    <select name="roomType" id="roomTypeDropdown" required>
+      <option value="">Select a Room</option>
+    </select><br>
+    <h1>Enter Your Details:</h1>
+    <label for="">Name</label>
+    <input type="text" name="name" placeholder="Your Name" required><br>
+    <label for="">Email</label>
+    <input type="email" placeholder="enter your email" required><br>
+    <label for="">Phone No</label>
+    <input type="tel" placeholder="enter your number" pattern="[0-9]{10}" required><br>
+    <label for="">Country/Region</label>
+    <select name="" id="">
+      <option value="">India</option>
+      <option value="">Russia</option>
+      <option value="">Japan</option>
+      <option value="">Mongolia</option>
+      <option value="">Namibia</option>
+      <option value="">Thailand</option>
+      <option value="">Korea</option>
+      <option value="">Peru</option>
+      <option value="">philippines</option>
+      <option value="">Singapursss</option>
+    </select><br>
+    <button type="submit">Book</button>
+  </form>
+  <p id="confirmation"></p>
+  <script src="script.js"></script>
+</body>
+</html>

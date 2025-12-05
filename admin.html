@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <a href="index.html"><img class="logo" src="img/mylogo.jpg.jpeg" alt="image1"></a>
+    <nav>
+        <ul>
+          <a href="customerbooking.html">Customer Bookings</a> |
+          <a href="manageroom.html">Manage Rooms</a> |
+          <a href="roomlist.html">Room List</a> |
+          <a href="index.html">Admin</a>
+        </ul>
+    </nav>
+</div>
+
+  <h1>Admin Dashboard</h1>
+  <section>
+    <h2>Customer Bookings</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Room Type</th>
+          <th>Check-In</th>
+          <th>Check-Out</th>
+        </tr>
+      </thead>
+      <tbody id="bookingTable"></tbody>
+    </table>
+    <ul id="bookings"></ul>
+  </section>
+
+  <section>
+    <h2>Manage Rooms</h2>
+    <form id="roomForm">
+      <input type="text" name="roomType" placeholder="Room Type" required>
+      <input type="number" name="price" placeholder="Price (INR)" required>
+      <input type="number" name="stock" placeholder="Stock (number of rooms)" required>
+      <input type="text" name="title" placeholder="Room Title" required>
+      <textarea name="description" placeholder="Room Description" required></textarea>
+      <input type="text" name="price" placeholder="Price per night" required>
+      <input type="file" name="image" accept="image/*" required>
+      <button type="submit">Save Room</button>
+    </form>
+
+    <h3>Room List</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Room Type</th>
+          <th>Price</th>
+          <th>Stock</th>
+          <th>Image</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="roomTable"></tbody>
+    </table>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
